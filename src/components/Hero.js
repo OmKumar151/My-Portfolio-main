@@ -34,9 +34,9 @@ export const Hero = () => (
                 Game Developer
       </p>
 
-      <p className="mt-4 text-base md:text-[1.1rem] text-gray-700 dark:text-gray-300 leading-relaxed">
-        A motivated and detail-oriented Computer Science master’s student with hands-on experience in game development, software testing, and collaborative Agile-style environments. I bring a strong foundation in programming, QA/testing, and problem-solving, combined with excellent communication and coordination skills developed through both technical roles and customer-facing work. I am seeking an opportunity where I can contribute to high-quality software development, support testing and analysis efforts, and continue growing as a software and QA professional.
-      </p>
+            <p className="mt-4 text-base md:text-[1.1rem] text-gray-700 dark:text-gray-300 leading-relaxed">
+                A motivated and detail-oriented Computer Science master's student with hands-on experience in game development, software testing, and collaborative Agile-style environments. I bring a strong foundation in programming, QA/testing, and problem-solving, combined with excellent communication and coordination skills developed through both technical roles and customer-facing work. I am seeking an opportunity where I can contribute to high-quality software development, support testing and analysis efforts, and continue growing as a software and QA professional.
+            </p>
 
       {/* Email & Phone with white outline icons */}
       <div className="mt-6 flex flex-col gap-4 text-blue-700 dark:text-blue-300 font-medium max-w-sm">
